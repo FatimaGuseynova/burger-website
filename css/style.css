@@ -48,7 +48,7 @@ nav {
 }
 
 .navbar {
-    padding-top: 20px;
+    padding: 10px 0;
 }
 
 .navbar li a {
@@ -69,7 +69,7 @@ nav {
 .main-inf {
     padding-top: 50px;
     display: flex;
-    align-items: center;
+    align-items: start;
     justify-content: space-between;
 }
 
